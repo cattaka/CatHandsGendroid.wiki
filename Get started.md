@@ -5,7 +5,7 @@ Following is configuration for Android Studio and Eclipse.
 ### Configure your build.gradle.
 Add following configuration.
 ```
-def CHGVersion = 'XXX'
+def CHGVersion = 'X.X.X'
 dependencies {
     apt 'net.cattaka:cathandsgendroid-apt:$CHGVersion'
     compile 'net.cattaka:cathandsgendroid-core:$CHGVersion'
@@ -35,5 +35,16 @@ buildscript {
 ```
 
 ## Go with Eclipse(ADT)
+### Download Jars
+At first, download following 2 jar files from http://mvnrepository.com/artifact/net.cattaka
+* cathandsgendroid-core-x.x.x.jar
+* cathandsgendroid-apt-x.x.x.jar
+Next, put cathandsgendroid-core-x.x.x.jar to ./libs/ directory,
+and put cathandsgendroid-apt-x.x.x.jar to ./factory/ directory.
 
+Open the project property and go to **Java Compiler -> Annotation Processor**
+and check **Enable annotation processing**. 
+Go to **Java Compiler -> Annotation Processor -> Factory path**
+and add cathandsgendroid-apt-x.x.x.jar to list.
 
+Have a fun!!
