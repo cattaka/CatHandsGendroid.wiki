@@ -22,6 +22,10 @@ Specify which fields are used for find.
 * ex3 : find={"team:userId-"} : find team and orderBy userId desc.
 * ex4 : find={"", "userId", "team:userId-"} : multiple indications are also allowed.
 
+### query
+Specify direct query sql. Note that column names must be same with field. e.g
+* ex1 : unique={"Query1:select val1,val2 from mytable", "Query2:select max(val1) as val1, max(val2) as val2 from mytable"}
+
 ### unique
 Specify which fields combinations are unique. e.g
 If colmuns specified here are matched with find, the return value type of find method will be single type.
