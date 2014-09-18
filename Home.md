@@ -12,6 +12,9 @@ We use Java annotations to generate code.
 * Generate Parcel utility classes
 * Generate Async method call utility classes
 
+## Sample Application
+* [FastCheckList](https://github.com/cattaka/FastCheckList)
+
 ## Next step
 * [Get started!](Get started)
 * [How to Generate DB utility classes](How to Generate DB utility classes)
