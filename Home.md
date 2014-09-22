@@ -18,5 +18,5 @@ We use Java annotations to generate code.
 ## Next step
 * [Get started!](Get started)
 * [How to Generate DB utility classes](How to Generate DB utility classes)
-* [How to Generate Parcel utility classes](How to Generate Parcel utility classes) writing now...
+* [How to Generate Parcel utility classes](How to Generate Parcel utility classes)
 * [How to Generate Async method call utility classes](Generate Async method call utility classes) writing now...
