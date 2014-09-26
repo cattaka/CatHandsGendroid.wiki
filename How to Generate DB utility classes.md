@@ -24,7 +24,7 @@ Specify which fields are used for find.
 
 ### query
 Specify direct query sql. Note that column names must be same with field. e.g
-* ex1 : unique={"Query1:select val1,val2 from mytable", "Query2:select max(val1) as val1, max(val2) as val2 from mytable"}
+* ex1 : query={"Query1:select val1,val2 from mytable", "Query2:select max(val1) as val1, max(val2) as val2 from mytable"}
 
 ### unique
 Specify which fields combinations are unique. e.g
