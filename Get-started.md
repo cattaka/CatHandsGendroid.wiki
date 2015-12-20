@@ -4,6 +4,8 @@ Following is configuration for Android Studio and Eclipse.
 ## Go with Android Studio
 ### Configure your build.gradle.
 Add following configuration.
+You can check which version is available from [here](https://bintray.com/cattaka/maven/net.cattaka%3Acathandsgendroid-core/view)
+
 ```
 def CHGVersion = 'X.X.X'
 dependencies {
