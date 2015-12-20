@@ -19,8 +19,8 @@ You can use the [android-apt](https://bitbucket.org/hvisser/android-apt) Gradle 
 apply plugin: 'com.neenbedankt.android-apt'
 apt {
     arguments {
-        androidManifestFile variant.processResources.manifestFile
-        resourcePackageName 'com.myproject.package'
+        resourcePackageName android.defaultConfig.applicationId
+        androidManifestFile variant.outputs[0]?.processResources?.manifestFile
     }
 }
 buildscript {
@@ -28,8 +28,8 @@ buildscript {
         jcenter()
     }
     dependencies {
-        classpath 'com.android.tools.build:gradle:0.12.2'
-        classpath 'com.neenbedankt.gradle.plugins:android-apt:1.4'
+        classpath 'com.android.tools.build:gradle:1.5.0'
+        classpath 'com.neenbedankt.gradle.plugins:android-apt:1.8'
     }
 }
 ```
